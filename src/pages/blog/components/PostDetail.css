@@ -1,0 +1,44 @@
+.post-detail {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.post-detail__back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post-detail__back:hover {
+  text-decoration: underline;
+}
+
+.post-detail__header h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+  color: #f9fafb;
+}
+
+.post-detail__meta {
+  display: flex;
+  gap: 0.5rem;
+  color: #9ca3af;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.post-detail__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-detail__body {
+  color: #d1d5db;
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
